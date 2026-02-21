@@ -1,0 +1,9 @@
+[user]
+	name = gcoter
+	email = guillaume.coter@gmail.com
+[credential]
+	helper = store
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
