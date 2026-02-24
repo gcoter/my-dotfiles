@@ -4,7 +4,7 @@
 
 - **Window manager**: sway
 - **Terminal**: alacritty
-- **Login Manager**: ly
+- **Display/Login Manager**: ly
 - **File Explorer**: nautilus
 - **Application Launcher**: wofi
 - **Task Bar**: waybar
