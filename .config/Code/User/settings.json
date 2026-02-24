@@ -1,0 +1,48 @@
+{
+    "files.autoSave": "afterDelay",
+    "explorer.confirmDelete": false,
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/*.pyc": true
+    },
+    "workbench.tree.indent": 20,
+    "terminal.integrated.defaultProfile.linux": "zsh",
+    "git.confirmSync": false,
+    "workbench.startupEditor": "none",
+    "jupyter.askForKernelRestart": false,
+    "terminal.integrated.inheritEnv": false,
+    "notebook.cellToolbarLocation": {
+        "default": "right",
+        "jupyter-notebook": "left"
+    },
+    "omnisharp.useGlobalMono": "always",
+    "omnisharp.monoPath": "/usr/bin/mono",
+    "explorer.confirmDragAndDrop": false,
+    "dvc.doNotRecommendRedHatExtension": true,
+    "debug.javascript.defaultRuntimeExecutable": {
+        "pwa-node": "node"
+    },
+    "[python]": {
+        "editor.formatOnType": true
+    },
+    "java.test.config": {
+
+    },
+    "editor.inlineSuggest.enabled": true,
+    "security.workspace.trust.untrustedFiles": "open",
+    "scm.showHistoryGraph": false,
+    "python.createEnvironment.trigger": "off",
+    "editor.minimap.enabled": false,
+    "terminal.integrated.env.linux": {
+        "GTK_PATH": null,
+        "GIO_MODULE_DIR": null,
+    },
+    "explorer.confirmPasteNative": false,
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "python": false
+    }
+}
