@@ -6,8 +6,10 @@
 - **Terminal**: alacritty
 - **Display/Login Manager**: ly
 - **File Explorer**: nautilus
+    - **MTP integration** (to connect Android devices): gvfs-mtp
 - **Application Launcher**: wofi
 - **Task Bar**: waybar
+- **Notification Daemon**: mako
 
 ## zsh
 ```bash
